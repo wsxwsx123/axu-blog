@@ -2,7 +2,7 @@ import {GLTFLoader} from './vendor/GLTFLoader.js';
 
 const {sin,cos,exp,PI}=Math;
 export async function loadKitten(){
-  const {scene:model}=await new GLTFLoader().loadAsync(new URL('./models/niangao.glb',import.meta.url).href);
+  const {scene:model}=await new GLTFLoader().loadAsync(new URL('./models/niangao.glb?v=2',import.meta.url).href);
   const node=name=>model.getObjectByName(name);
   const head=node('Head'),body=node('Body'),tail=node('Tail'),bell=node('Bell');
   const tongue=node('Tongue'),bow=node('Bow');
