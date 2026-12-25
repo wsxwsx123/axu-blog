@@ -4,11 +4,13 @@ const {sin,cos,abs,PI,exp} = Math;
 const clamp=(x,lo=-1,hi=1)=>Math.max(lo,Math.min(hi,x));
 const brown=0x522c26;
 
-import { makeKitten } from './kitten-model.js';
+import { loadKitten } from './kitten-rig.js';
 
-export function mount(root) {
+export async function mount(root) {
   const room=root.querySelector(".pet-room"), hit=room.querySelector(".pet-hit");
   const ballButton=room.querySelector(".pet-ball");
+  const rig=await loadKitten();
+  if(!root.isConnected)return;
   const renderer=new T.WebGLRenderer({alpha:true,antialias:true,powerPreference:"low-power"});
   const scene=new T.Scene(), W=25/3, H=5;
   const camera=new T.OrthographicCamera(-W/2,W/2,H/2,-H/2,.1,50);
@@ -26,7 +28,7 @@ export function mount(root) {
   function oval(p,c,x,y,z,a,b,d){
     const o=mesh(p,sphere,c,x,y,z);o.scale.set(a,b,d);return o;
   }
-  scene.add(new T.HemisphereLight(0xfffdf9,0xffe9d6,2.44));
+  scene.add(new T.HemisphereLight(0xfffdf9,0xffe9d6,1.94));
   add(scene,new T.DirectionalLight(0xfff7eb,1.16),-4,6,5);
   add(scene,new T.DirectionalLight(0xffe8c6,1.64),2,4,-4);
   add(scene,new T.DirectionalLight(0xe1efff,.57),4,1,3);
@@ -39,8 +41,8 @@ export function mount(root) {
     return mesh(scene,new T.PlaneGeometry(w,h),m,0,-.12,z);
   }
   const shade=shadow(3.7,.65,-.2), ballShade=shadow(1.22,.32,1.2);
-  const cat=group(scene), torso=group(cat), head=group(torso,0,2.05,.08);
-  const rig=makeKitten(cat,torso,head);
+  const cat=group(scene);
+  cat.add(rig.model);
 
   const toy=group(scene);
   oval(toy,0xf46f8f,0,0,0,.385,.385,.385);
@@ -80,7 +82,7 @@ export function mount(root) {
       if(abs(bx)>3.67){bx=clamp(bx,-3.67,3.67);vx*=-.7}
     }
     const side=bx>=catX?1:-1;
-    const goal=action==="play"?clamp(bx-side*1.02,-2.39,2.39):0;
+    const goal=action==="play" && age>.19?clamp(bx-side*1.02,-2.39,2.39):0;
     catV+=(goal-catX)*dt*63;catV*=exp(-dt*12);catX+=catV*dt;
     swat=Math.max(0,swat-dt);
     if(!held && action==="play" && abs(bx-catX)<1.34 && by<.9 && swat===0 && age>.3){
@@ -92,7 +94,7 @@ export function mount(root) {
     ballButton.style.left=(projected.x+1)*50+"%";ballButton.style.top=(1-projected.y)*50+"%";
     const stride=clamp(abs(catV)/3,0,1);
     const bob=reduced?0:sin(clock*2.65)*.021;
-    const leap=play*Math.max(0,by-1.15)*.19;
+    const leap=reduced?0:play*Math.max(0,by-1.15)*.19;
     cat.position.set(catX,leap+stride*abs(sin(clock*12))*.085,0);
     spin=approach(spin,spinTarget,15,dt);
     cat.rotation.y=spin+clamp(catV*.065+side*play*.15,-.33,.33);

@@ -29,8 +29,8 @@ function bindKitten() {
   const get = selector => root.querySelector(selector);
   const room = get(".pet-room"), ball = get(".pet-ball"), hit = get(".pet-hit");
   let model;
-  import("./kitten-3d.js").then(({mount})=>{
-    if (root.isConnected) model=mount(root);
+  import("./kitten-3d.js?v=blender").then(async ({mount})=>{
+    if (root.isConnected) model=await mount(root);
   }).catch(err=>console.warn("Interactive illustration fallback",err));
   root.disposePet=()=>{clearTimeout(timer);model?.dispose()};
   const key = "axu.kitten.v1";
@@ -139,7 +139,7 @@ function bindKitten() {
     model?.turn(delta/room.clientWidth);
   };
   turn.onclick=e=>{if(!e.detail||turnDistance<5)model?.turn(.25)};
-  hit.onpointerenter=e=>{if(!model && e.pointerType==="mouse" && root.dataset.action==="idle")react("wave","嗨，碰个爪！",1200)};
+  hit.onpointerenter=e=>{if(e.pointerType==="mouse" && root.dataset.action==="idle")react("wave","嗨，碰个爪！",1200)};
   let start;
   ball.onpointerdown=e=>{
     if (!e.isPrimary || e.button!==0) return;
