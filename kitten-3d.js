@@ -4,7 +4,7 @@ const {sin,cos,abs,PI,exp} = Math;
 const clamp=(x,lo=-1,hi=1)=>Math.max(lo,Math.min(hi,x));
 const brown=0x522c26;
 
-import { loadKitten } from './kitten-rig.js?v=velvet';
+import { loadKitten } from './kitten-rig.js?v=apricot';
 
 export async function mount(root) {
   const room=root.querySelector(".pet-room"), hit=room.querySelector(".pet-hit");
