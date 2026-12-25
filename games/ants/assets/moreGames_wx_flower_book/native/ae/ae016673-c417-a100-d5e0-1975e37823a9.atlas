@@ -1,0 +1,27 @@
+
+icon_vfx.png
+size: 229,136
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+light1
+  rotate: true
+  xy: 2, 7
+  size: 127, 117
+  orig: 127, 117
+  offset: 0, 0
+  index: -1
+light2
+  rotate: false
+  xy: 121, 2
+  size: 24, 24
+  orig: 24, 26
+  offset: 0, 1
+  index: -1
+light3
+  rotate: false
+  xy: 121, 28
+  size: 106, 106
+  orig: 106, 106
+  offset: 0, 0
+  index: -1

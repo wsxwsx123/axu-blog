@@ -1,0 +1,41 @@
+
+convert.png
+size: 740,455
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bz
+  rotate: false
+  xy: 2, 267
+  size: 736, 186
+  orig: 738, 188
+  offset: 1, 1
+  index: -1
+qe
+  rotate: true
+  xy: 404, 75
+  size: 190, 166
+  orig: 190, 166
+  offset: 0, 0
+  index: -1
+w
+  rotate: false
+  xy: 2, 2
+  size: 400, 263
+  orig: 400, 263
+  offset: 0, 0
+  index: -1
+xh
+  rotate: false
+  xy: 404, 32
+  size: 47, 41
+  orig: 49, 43
+  offset: 1, 1
+  index: -1
+yy
+  rotate: false
+  xy: 453, 34
+  size: 168, 39
+  orig: 170, 41
+  offset: 1, 1
+  index: -1

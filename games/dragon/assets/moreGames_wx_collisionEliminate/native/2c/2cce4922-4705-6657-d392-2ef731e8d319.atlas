@@ -1,0 +1,76 @@
+
+she.png
+size: 252,737
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+biyan
+  rotate: true
+  xy: 217, 2
+  size: 40, 24
+  orig: 42, 26
+  offset: 1, 1
+  index: -1
+biyan2
+  rotate: false
+  xy: 2, 16
+  size: 40, 24
+  orig: 42, 26
+  offset: 1, 1
+  index: -1
+s
+  rotate: false
+  xy: 2, 73
+  size: 106, 52
+  orig: 106, 52
+  offset: 0, 0
+  index: -1
+s2
+  rotate: false
+  xy: 110, 73
+  size: 106, 52
+  orig: 106, 52
+  offset: 0, 0
+  index: -1
+she
+  rotate: true
+  xy: 2, 432
+  size: 303, 248
+  orig: 308, 250
+  offset: 3, 1
+  index: -1
+she2
+  rotate: true
+  xy: 2, 127
+  size: 303, 248
+  orig: 308, 250
+  offset: 3, 1
+  index: -1
+shetou
+  rotate: true
+  xy: 218, 44
+  size: 81, 29
+  orig: 81, 29
+  offset: 0, 0
+  index: -1
+shetou2
+  rotate: false
+  xy: 2, 42
+  size: 81, 29
+  orig: 81, 29
+  offset: 0, 0
+  index: -1
+x
+  rotate: false
+  xy: 85, 11
+  size: 68, 60
+  orig: 68, 60
+  offset: 0, 0
+  index: -1
+x2
+  rotate: true
+  xy: 155, 3
+  size: 68, 60
+  orig: 68, 60
+  offset: 0, 0
+  index: -1

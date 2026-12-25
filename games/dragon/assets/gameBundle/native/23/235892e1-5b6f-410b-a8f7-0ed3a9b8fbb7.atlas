@@ -1,0 +1,12 @@
+fire_breath.png
+size: 148, 62
+format: RGBA8888
+filter: Linear, Linear
+repeat: none
+yx_long_huoyan
+  rotate: false
+  xy: 0, 0
+  size: 148, 62
+  orig: 148, 62
+  offset: 0, 0
+  index: -1

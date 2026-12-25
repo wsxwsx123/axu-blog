@@ -1,0 +1,146 @@
+
+fire.png
+size: 1670,369
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fire_02
+  rotate: true
+  xy: 1522, 213
+  size: 154, 60
+  orig: 154, 60
+  offset: 0, 0
+  index: -1
+png/huo0001
+  rotate: false
+  xy: 1042, 193
+  size: 160, 174
+  orig: 200, 200
+  offset: 17, 13
+  index: -1
+png/huo0002
+  rotate: false
+  xy: 1204, 193
+  size: 158, 174
+  orig: 200, 200
+  offset: 20, 13
+  index: -1
+png/huo0003
+  rotate: false
+  xy: 863, 8
+  size: 161, 178
+  orig: 200, 200
+  offset: 20, 13
+  index: -1
+png/huo0004
+  rotate: false
+  xy: 182, 2
+  size: 164, 181
+  orig: 200, 200
+  offset: 18, 13
+  index: -1
+png/huo0005
+  rotate: false
+  xy: 347, 187
+  size: 167, 180
+  orig: 200, 200
+  offset: 15, 15
+  index: -1
+png/huo0006
+  rotate: false
+  xy: 348, 5
+  size: 164, 180
+  orig: 200, 200
+  offset: 16, 14
+  index: -1
+png/huo0007
+  rotate: false
+  xy: 695, 7
+  size: 166, 179
+  orig: 200, 200
+  offset: 15, 15
+  index: -1
+png/huo0008
+  rotate: false
+  xy: 176, 185
+  size: 169, 182
+  orig: 200, 200
+  offset: 16, 14
+  index: -1
+png/huo0009
+  rotate: false
+  xy: 516, 188
+  size: 175, 179
+  orig: 200, 200
+  offset: 14, 15
+  index: -1
+png/huo0010
+  rotate: false
+  xy: 514, 6
+  size: 179, 179
+  orig: 200, 200
+  offset: 13, 15
+  index: -1
+png/huo0011
+  rotate: true
+  xy: 2, 2
+  size: 181, 178
+  orig: 200, 200
+  offset: 12, 15
+  index: -1
+png/huo0012
+  rotate: true
+  xy: 2, 185
+  size: 182, 172
+  orig: 200, 200
+  offset: 11, 15
+  index: -1
+png/huo0013
+  rotate: true
+  xy: 693, 188
+  size: 179, 173
+  orig: 200, 200
+  offset: 13, 15
+  index: -1
+png/huo0014
+  rotate: true
+  xy: 868, 190
+  size: 177, 172
+  orig: 200, 200
+  offset: 14, 15
+  index: -1
+png/huo0015
+  rotate: false
+  xy: 1514, 24
+  size: 154, 170
+  orig: 200, 200
+  offset: 24, 15
+  index: -1
+png/huo0016
+  rotate: false
+  xy: 1364, 196
+  size: 156, 171
+  orig: 200, 200
+  offset: 22, 15
+  index: -1
+png/huo0017
+  rotate: false
+  xy: 1352, 19
+  size: 160, 172
+  orig: 200, 200
+  offset: 17, 15
+  index: -1
+png/huo0018
+  rotate: false
+  xy: 1190, 17
+  size: 160, 174
+  orig: 200, 200
+  offset: 17, 14
+  index: -1
+png/huo0019
+  rotate: false
+  xy: 1026, 14
+  size: 162, 174
+  orig: 200, 200
+  offset: 15, 13
+  index: -1

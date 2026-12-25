@@ -1,0 +1,27 @@
+
+jiazai.png
+size: 189,102
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+loading_deck1
+  rotate: false
+  xy: 122, 35
+  size: 65, 65
+  orig: 67, 67
+  offset: 1, 1
+  index: -1
+loading_deck_star1
+  rotate: false
+  xy: 122, 12
+  size: 21, 21
+  orig: 23, 23
+  offset: 1, 1
+  index: -1
+loading_rabit
+  rotate: true
+  xy: 2, 2
+  size: 98, 118
+  orig: 98, 118
+  offset: 0, 0
+  index: -1

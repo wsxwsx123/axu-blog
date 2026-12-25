@@ -1,0 +1,313 @@
+
+jiesuan.png
+size: 1174,1032
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+STBO2
+  rotate: false
+  xy: 1003, 402
+  size: 128, 113
+  orig: 128, 126
+  offset: 0, 6
+  index: -1
+sb_xh
+  rotate: true
+  xy: 1062, 31
+  size: 66, 76
+  orig: 68, 78
+  offset: 1, 1
+  index: -1
+sg_00002
+  rotate: false
+  xy: 438, 160
+  size: 16, 14
+  orig: 383, 154
+  offset: 0, 8
+  index: -1
+sg_00003
+  rotate: true
+  xy: 1140, 62
+  size: 35, 20
+  orig: 383, 154
+  offset: 0, 8
+  index: -1
+sg_00004
+  rotate: true
+  xy: 1133, 455
+  size: 60, 25
+  orig: 383, 154
+  offset: 0, 8
+  index: -1
+sg_00005
+  rotate: true
+  xy: 835, 2
+  size: 92, 57
+  orig: 383, 154
+  offset: 0, 4
+  index: -1
+sg_00006
+  rotate: false
+  xy: 943, 71
+  size: 117, 71
+  orig: 383, 154
+  offset: 6, 1
+  index: -1
+sg_00007
+  rotate: false
+  xy: 623, 6
+  size: 124, 85
+  orig: 383, 154
+  offset: 36, 2
+  index: -1
+sg_00008
+  rotate: true
+  xy: 790, 375
+  size: 143, 118
+  orig: 383, 154
+  offset: 55, 5
+  index: -1
+sg_00009
+  rotate: true
+  xy: 794, 219
+  size: 154, 135
+  orig: 383, 154
+  offset: 83, 8
+  index: -1
+sg_00010
+  rotate: true
+  xy: 1027, 872
+  size: 158, 145
+  orig: 383, 154
+  offset: 118, 8
+  index: -1
+sg_00011
+  rotate: false
+  xy: 438, 176
+  size: 186, 149
+  orig: 383, 154
+  offset: 128, 5
+  index: -1
+sg_00012
+  rotate: false
+  xy: 823, 525
+  size: 194, 148
+  orig: 383, 154
+  offset: 156, 6
+  index: -1
+sg_00013
+  rotate: true
+  xy: 1026, 656
+  size: 196, 146
+  orig: 383, 154
+  offset: 187, 8
+  index: -1
+sg_00014
+  rotate: true
+  xy: 482, 11
+  size: 163, 139
+  orig: 383, 154
+  offset: 220, 8
+  index: -1
+sg_00015
+  rotate: false
+  xy: 1066, 99
+  size: 105, 88
+  orig: 383, 154
+  offset: 278, 8
+  index: -1
+sg_00016
+  rotate: false
+  xy: 749, 6
+  size: 84, 85
+  orig: 383, 154
+  offset: 299, 8
+  index: -1
+star
+  rotate: false
+  xy: 1133, 428
+  size: 22, 25
+  orig: 22, 25
+  offset: 0, 0
+  index: -1
+star_big
+  rotate: false
+  xy: 438, 327
+  size: 193, 191
+  orig: 196, 195
+  offset: 2, 1
+  index: -1
+star_big_00000
+  rotate: true
+  xy: 931, 261
+  size: 9, 10
+  orig: 196, 195
+  offset: 36, 7
+  index: -1
+star_big_00001
+  rotate: false
+  xy: 894, 49
+  size: 35, 45
+  orig: 196, 195
+  offset: 30, 2
+  index: -1
+star_big_00002
+  rotate: false
+  xy: 932, 5
+  size: 51, 64
+  orig: 196, 195
+  offset: 29, 2
+  index: -1
+star_big_00003
+  rotate: false
+  xy: 910, 404
+  size: 91, 119
+  orig: 196, 195
+  offset: 3, 3
+  index: -1
+star_big_00004
+  rotate: false
+  xy: 931, 272
+  size: 123, 128
+  orig: 196, 195
+  offset: 2, 7
+  index: -1
+star_big_00005
+  rotate: false
+  xy: 1019, 517
+  size: 146, 137
+  orig: 196, 195
+  offset: 2, 4
+  index: -1
+star_big_00006
+  rotate: true
+  xy: 340, 3
+  size: 155, 140
+  orig: 196, 195
+  offset: 5, 3
+  index: -1
+star_big_00007
+  rotate: false
+  xy: 633, 369
+  size: 155, 149
+  orig: 196, 195
+  offset: 10, 4
+  index: -1
+star_big_00008
+  rotate: true
+  xy: 633, 225
+  size: 142, 159
+  orig: 196, 195
+  offset: 24, 10
+  index: -1
+star_big_00009
+  rotate: true
+  xy: 626, 93
+  size: 130, 161
+  orig: 196, 195
+  offset: 42, 22
+  index: -1
+star_big_00010
+  rotate: true
+  xy: 789, 96
+  size: 121, 152
+  orig: 196, 195
+  offset: 62, 40
+  index: -1
+star_big_00011
+  rotate: false
+  xy: 943, 144
+  size: 121, 126
+  orig: 196, 195
+  offset: 70, 66
+  index: -1
+star_big_00012
+  rotate: false
+  xy: 1056, 290
+  size: 116, 110
+  orig: 196, 195
+  offset: 78, 82
+  index: -1
+star_big_00013
+  rotate: false
+  xy: 1066, 189
+  size: 106, 99
+  orig: 196, 195
+  offset: 88, 93
+  index: -1
+star_big_00014
+  rotate: true
+  xy: 894, 4
+  size: 43, 36
+  orig: 196, 195
+  offset: 150, 107
+  index: -1
+star_big_00015
+  rotate: false
+  xy: 1027, 861
+  size: 9, 9
+  orig: 196, 195
+  offset: 180, 126
+  index: -1
+tw_fail_db
+  rotate: false
+  xy: 438, 854
+  size: 587, 176
+  orig: 587, 176
+  offset: 0, 0
+  index: -1
+tw_fail_light
+  rotate: false
+  xy: 2, 596
+  size: 434, 434
+  orig: 525, 528
+  offset: 46, 48
+  index: -1
+tw_fail_pic
+  rotate: false
+  xy: 2, 2
+  size: 336, 156
+  orig: 336, 156
+  offset: 0, 0
+  index: -1
+tw_success_db
+  rotate: false
+  xy: 438, 675
+  size: 586, 177
+  orig: 586, 177
+  offset: 0, 0
+  index: -1
+tw_success_light
+  rotate: false
+  xy: 2, 160
+  size: 434, 434
+  orig: 525, 528
+  offset: 46, 48
+  index: -1
+tw_success_pic
+  rotate: false
+  xy: 438, 520
+  size: 383, 153
+  orig: 383, 154
+  offset: 0, 1
+  index: -1
+
+jiesuan2.png
+size: 650,360
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+jp/fs_vfx_c_add
+  rotate: false
+  xy: 2, 2
+  size: 356, 356
+  orig: 356, 356
+  offset: 0, 0
+  index: -1
+jp/mult_vfx_c_add
+  rotate: false
+  xy: 360, 70
+  size: 288, 288
+  orig: 288, 288
+  offset: 0, 0
+  index: -1

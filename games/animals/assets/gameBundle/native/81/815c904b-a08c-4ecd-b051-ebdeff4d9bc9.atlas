@@ -1,0 +1,145 @@
+
+yxsb.png
+size: 636,1009
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+VSDFAS
+  rotate: false
+  xy: 418, 12
+  size: 83, 83
+  orig: 85, 85
+  offset: 1, 1
+  index: -1
+bz
+  rotate: false
+  xy: 2, 443
+  size: 512, 564
+  orig: 516, 568
+  offset: 2, 2
+  index: -1
+ds
+  rotate: false
+  xy: 2, 216
+  size: 320, 225
+  orig: 320, 225
+  offset: 0, 0
+  index: -1
+fada
+  rotate: false
+  xy: 2, 73
+  size: 414, 69
+  orig: 414, 69
+  offset: 0, 0
+  index: -1
+fail_title_deck1
+  rotate: false
+  xy: 418, 97
+  size: 107, 120
+  orig: 109, 122
+  offset: 1, 1
+  index: -1
+fail_title_deck2
+  rotate: false
+  xy: 324, 267
+  size: 156, 174
+  orig: 156, 174
+  offset: 0, 0
+  index: -1
+fsdfsa
+  rotate: false
+  xy: 2, 144
+  size: 414, 70
+  orig: 414, 70
+  offset: 0, 0
+  index: -1
+fszdasdA
+  rotate: false
+  xy: 2, 2
+  size: 414, 69
+  orig: 414, 69
+  offset: 0, 0
+  index: -1
+hg
+  rotate: true
+  xy: 482, 219
+  size: 196, 134
+  orig: 198, 136
+  offset: 1, 1
+  index: -1
+sx
+  rotate: false
+  xy: 527, 151
+  size: 55, 66
+  orig: 57, 68
+  offset: 1, 1
+  index: -1
+tf
+  rotate: true
+  xy: 516, 417
+  size: 590, 118
+  orig: 592, 120
+  offset: 1, 1
+  index: -1
+zyfz
+  rotate: false
+  xy: 527, 96
+  size: 64, 53
+  orig: 66, 55
+  offset: 1, 1
+  index: -1
+
+yxsb2.png
+size: 1906,359
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+jp/mw_vfx_d_add_00
+  rotate: false
+  xy: 1634, 36
+  size: 270, 321
+  orig: 270, 585
+  offset: 0, 62
+  index: -1
+jp/mw_vfx_d_add_01
+  rotate: false
+  xy: 2, 2
+  size: 270, 355
+  orig: 270, 585
+  offset: 0, 62
+  index: -1
+jp/mw_vfx_d_add_02
+  rotate: false
+  xy: 818, 4
+  size: 270, 353
+  orig: 270, 585
+  offset: 0, 62
+  index: -1
+jp/mw_vfx_d_add_03
+  rotate: false
+  xy: 274, 2
+  size: 270, 355
+  orig: 270, 585
+  offset: 0, 62
+  index: -1
+jp/mw_vfx_d_add_04
+  rotate: false
+  xy: 1362, 20
+  size: 270, 337
+  orig: 270, 585
+  offset: 0, 62
+  index: -1
+jp/mw_vfx_d_add_05
+  rotate: false
+  xy: 1090, 4
+  size: 270, 353
+  orig: 270, 585
+  offset: 0, 62
+  index: -1
+jp/mw_vfx_d_add_06
+  rotate: false
+  xy: 546, 2
+  size: 270, 355
+  orig: 270, 585
+  offset: 0, 62
+  index: -1

@@ -1,0 +1,40 @@
+castle_dragon.png
+size: 1024, 1024
+format: RGBA8888
+filter: Linear, Linear
+repeat: none
+scene
+  rotate: false
+  xy: 2, 2
+  size: 608, 776
+  orig: 608, 776
+  offset: 0, 0
+  index: -1
+fire
+  rotate: false
+  xy: 640, 2
+  size: 152, 95
+  orig: 152, 95
+  offset: 0, 0
+  index: -1
+dragon_eye_l
+  rotate: false
+  xy: 640, 110
+  size: 35, 51
+  orig: 35, 51
+  offset: 0, 0
+  index: -1
+dragon_eye_r
+  rotate: false
+  xy: 690, 110
+  size: 62, 60
+  orig: 62, 60
+  offset: 0, 0
+  index: -1
+dragon_mouth_closed
+  rotate: false
+  xy: 640, 184
+  size: 162, 128
+  orig: 162, 128
+  offset: 0, 0
+  index: -1

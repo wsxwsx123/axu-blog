@@ -1,0 +1,27 @@
+
+victory_king_dragon.png
+size: 512, 512
+format: RGBA8888
+filter: Linear, Linear
+repeat: none
+scene
+  rotate: false
+  xy: 2, 2
+  size: 465, 439
+  orig: 465, 439
+  offset: 0, 0
+  index: -1
+star
+  rotate: false
+  xy: 474, 2
+  size: 24, 25
+  orig: 24, 25
+  offset: 0, 0
+  index: -1
+gold
+  rotate: false
+  xy: 474, 35
+  size: 4, 4
+  orig: 4, 4
+  offset: 0, 0
+  index: -1

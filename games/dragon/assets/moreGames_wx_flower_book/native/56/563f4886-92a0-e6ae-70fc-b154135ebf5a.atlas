@@ -1,0 +1,90 @@
+
+get.png
+size: 904,459
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+caidai1
+  rotate: false
+  xy: 2, 2
+  size: 13, 19
+  orig: 15, 21
+  offset: 1, 1
+  index: -1
+caidai2
+  rotate: false
+  xy: 866, 311
+  size: 28, 21
+  orig: 30, 23
+  offset: 1, 1
+  index: -1
+caidai3
+  rotate: false
+  xy: 866, 287
+  size: 22, 22
+  orig: 24, 24
+  offset: 1, 1
+  index: -1
+caidai4
+  rotate: false
+  xy: 778, 124
+  size: 22, 15
+  orig: 24, 17
+  offset: 1, 1
+  index: -1
+caidai5
+  rotate: false
+  xy: 808, 153
+  size: 13, 9
+  orig: 15, 11
+  offset: 1, 1
+  index: -1
+caidai6
+  rotate: false
+  xy: 778, 141
+  size: 28, 21
+  orig: 30, 23
+  offset: 1, 1
+  index: -1
+db
+  rotate: false
+  xy: 438, 2
+  size: 403, 101
+  orig: 405, 103
+  offset: 1, 1
+  index: -1
+fs_vfx_c_add
+  rotate: false
+  xy: 438, 105
+  size: 338, 352
+  orig: 356, 356
+  offset: 16, 2
+  index: -1
+light
+  rotate: false
+  xy: 2, 23
+  size: 434, 434
+  orig: 525, 528
+  offset: 46, 48
+  index: -1
+liwu
+  rotate: false
+  xy: 778, 334
+  size: 124, 123
+  orig: 126, 125
+  offset: 1, 1
+  index: -1
+liwu1
+  rotate: false
+  xy: 778, 249
+  size: 86, 83
+  orig: 88, 85
+  offset: 1, 1
+  index: -1
+liwu2
+  rotate: false
+  xy: 778, 164
+  size: 86, 83
+  orig: 89, 85
+  offset: 1, 1
+  index: -1

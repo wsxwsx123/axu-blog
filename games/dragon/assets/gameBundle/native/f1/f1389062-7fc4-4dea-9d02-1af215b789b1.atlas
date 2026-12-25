@@ -1,0 +1,48 @@
+
+king.png
+size: 512, 512
+format: RGBA8888
+filter: Linear, Linear
+repeat: none
+fear
+  rotate: false
+  xy: 3, 3
+  size: 141, 200
+  orig: 141, 200
+  offset: 0, 0
+  index: -1
+idle
+  rotate: false
+  xy: 150, 3
+  size: 142, 197
+  orig: 142, 197
+  offset: 0, 0
+  index: -1
+victory
+  rotate: false
+  xy: 298, 3
+  size: 150, 186
+  orig: 150, 186
+  offset: 0, 0
+  index: -1
+defeat
+  rotate: false
+  xy: 3, 209
+  size: 144, 181
+  orig: 144, 181
+  offset: 0, 0
+  index: -1
+idle_half
+  rotate: false
+  xy: 153, 209
+  size: 142, 197
+  orig: 142, 197
+  offset: 0, 0
+  index: -1
+idle_shut
+  rotate: false
+  xy: 301, 209
+  size: 142, 197
+  orig: 142, 197
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,220 @@
+.themeMenu {
+  position: relative;
+  display: flex;
+  align-items: center;
+  margin-left: 4px;
+  flex-shrink: 0;
+}
+
+.themeSwitch {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--border-strong);
+  background: var(--surface-inset);
+  border-radius: 50%;
+  width: 36px;
+  height: 36px;
+  color: var(--ink);
+  transition:
+    background 0.2s ease,
+    border-color 0.2s ease,
+    transform 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.themeSwitch svg {
+  width: 18px;
+  height: 18px;
+  display: block;
+}
+
+.themeSwitch:hover,
+.themeMenu.open .themeSwitch {
+  background: var(--nav-active);
+  border-color: var(--ink-subtle);
+}
+
+.themeSwitch:hover svg {
+  transform: rotate(18deg);
+}
+
+.themeSwitch svg {
+  transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Custom frosted popover dropdown */
+.themeDropdown {
+  position: absolute;
+  top: calc(100% + 12px);
+  right: 0;
+  min-width: 152px;
+  padding: 6px;
+  border-radius: 18px;
+  background: var(--surface-strong);
+  backdrop-filter: blur(22px) saturate(165%);
+  -webkit-backdrop-filter: blur(22px) saturate(165%);
+  border: 1px solid var(--border-strong);
+  box-shadow: var(--shadow-lg);
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  z-index: 40;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transform: translateY(-6px) scale(0.96);
+  transform-origin: top right;
+  transition:
+    opacity 0.18s ease,
+    transform 0.22s cubic-bezier(0.22, 1, 0.36, 1),
+    visibility 0.18s;
+}
+
+.themeMenu.open .themeDropdown {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transform: translateY(0) scale(1);
+}
+
+.themeDropdown button {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 11px;
+  border-radius: 12px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink-muted);
+  text-align: left;
+  white-space: nowrap;
+  transition:
+    background 0.16s ease,
+    color 0.16s ease;
+}
+
+.themeDropdown button:hover {
+  background: var(--surface-inset);
+  color: var(--ink);
+}
+
+.themeDropdown button[aria-checked="true"] {
+  background: var(--nav-active);
+  color: var(--ink);
+}
+
+.theme-opt-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  opacity: 0.85;
+}
+
+.theme-opt-icon svg {
+  width: 16px;
+  height: 16px;
+  display: block;
+}
+
+.theme-opt-label {
+  flex: 1;
+}
+
+.theme-opt-check {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  font-weight: 800;
+  background: var(--lime);
+  color: #111218;
+  opacity: 0;
+  transform: scale(0.6);
+  transition:
+    opacity 0.16s ease,
+    transform 0.18s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.themeDropdown button[aria-checked="true"] .theme-opt-check {
+  opacity: 1;
+  transform: scale(1);
+}
+
+/* Dark theme tokens */
+[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #111218;
+  --ink: #eceef4;
+  --ink-muted: #b4b7c7;
+  --ink-subtle: #8b8fa3;
+  --lime: #c2ec4b;
+  --lime-deep: #a9d936;
+  --surface: rgba(28, 30, 40, 0.78);
+  --surface-strong: rgba(28, 30, 41, 0.92);
+  --surface-inset: rgba(255, 255, 255, 0.06);
+  --header-bg: rgba(24, 26, 35, 0.76);
+  --nav-active: rgba(255, 255, 255, 0.11);
+  --border: rgba(255, 255, 255, 0.09);
+  --border-strong: rgba(255, 255, 255, 0.17);
+  --dot-color: rgba(255, 255, 255, 0.12);
+  --shadow-sm: 0 4px 20px rgba(0, 0, 0, 0.28);
+  --shadow-md: 0 14px 38px rgba(0, 0, 0, 0.42);
+  --shadow-lg: 0 22px 52px rgba(0, 0, 0, 0.58);
+}
+
+[data-theme="dark"] :is(.feature, .game-card, .headline) {
+  color: #111217;
+}
+
+[data-theme="dark"] :is(.game-card, .headline) {
+  background: color-mix(in srgb, var(--card-bg) 74%, #3c3e4d) !important;
+  border-color: rgba(255, 255, 255, 0.12);
+}
+
+[data-theme="dark"] nav .pill,
+[data-theme="dark"] article .pill {
+  background: #2f3241;
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+[data-theme="dark"] nav .pill:hover,
+[data-theme="dark"] article .pill:hover {
+  background: #3f4356;
+}
+
+[data-theme="dark"] .portrait img,
+[data-theme="dark"] .profile img {
+  border-color: rgba(255, 255, 255, 0.28);
+}
+
+[data-theme="dark"] #toys {
+  filter: brightness(0.88);
+}
+
+/* Keep the original fluid simulation intact and soften its output on dark pages. */
+html[data-theme="dark"] #waves {
+  opacity: 0.38;
+  filter: brightness(0.8) saturate(0.75);
+}
+
+@media (max-width: 520px) {
+  .themeSwitch {
+    width: 30px;
+    height: 30px;
+  }
+  .themeSwitch svg {
+    width: 15px;
+    height: 15px;
+  }
+  .themeDropdown {
+    min-width: 140px;
+  }
+}

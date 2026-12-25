@@ -1,0 +1,89 @@
+scale_break.png
+size: 512,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Boren 1
+  rotate: false
+  xy: 2, 96
+  size: 61, 55
+  orig: 80, 80
+  offset: 9, 12
+  index: -1
+Boren 2
+  rotate: true
+  xy: 2, 153
+  size: 62, 65
+  orig: 80, 80
+  offset: 7, 7
+  index: -1
+Boren 3
+  rotate: false
+  xy: 2, 217
+  size: 72, 69
+  orig: 80, 80
+  offset: 3, 6
+  index: -1
+Boren 4
+  rotate: false
+  xy: 2, 288
+  size: 74, 75
+  orig: 100, 100
+  offset: 17, 11
+  index: -1
+Boren 5
+  rotate: false
+  xy: 2, 46
+  size: 50, 48
+  orig: 100, 100
+  offset: 25, 26
+  index: -1
+Boren 6
+  rotate: false
+  xy: 2, 2
+  size: 50, 42
+  orig: 100, 100
+  offset: 24, 28
+  index: -1
+Smoke 1
+  rotate: false
+  xy: 100, 8
+  size: 72, 58
+  orig: 72, 58
+  offset: 0, 0
+  index: -1
+Smoke 2
+  rotate: false
+  xy: 180, 8
+  size: 72, 58
+  orig: 72, 58
+  offset: 0, 0
+  index: -1
+Smoke 3
+  rotate: false
+  xy: 260, 8
+  size: 72, 58
+  orig: 72, 58
+  offset: 0, 0
+  index: -1
+Smoke 4
+  rotate: false
+  xy: 340, 8
+  size: 72, 58
+  orig: 72, 58
+  offset: 0, 0
+  index: -1
+Smoke 5
+  rotate: false
+  xy: 100, 76
+  size: 72, 58
+  orig: 72, 58
+  offset: 0, 0
+  index: -1
+Smoke 6
+  rotate: false
+  xy: 180, 76
+  size: 72, 58
+  orig: 72, 58
+  offset: 0, 0
+  index: -1

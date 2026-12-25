@@ -1,0 +1,48 @@
+
+king_dragon.png
+size: 512, 512
+format: RGBA8888
+filter: Linear, Linear
+repeat: none
+banner
+  rotate: false
+  xy: 2, 2
+  size: 433, 394
+  orig: 433, 394
+  offset: 0, 0
+  index: -1
+king_eye_l
+  rotate: false
+  xy: 442, 2
+  size: 37, 34
+  orig: 37, 34
+  offset: 0, 0
+  index: -1
+king_eye_r
+  rotate: false
+  xy: 442, 42
+  size: 32, 29
+  orig: 32, 29
+  offset: 0, 0
+  index: -1
+dragon_eye_l
+  rotate: false
+  xy: 442, 77
+  size: 23, 37
+  orig: 23, 37
+  offset: 0, 0
+  index: -1
+dragon_eye_r
+  rotate: false
+  xy: 442, 120
+  size: 42, 37
+  orig: 42, 37
+  offset: 0, 0
+  index: -1
+tear
+  rotate: false
+  xy: 442, 163
+  size: 11, 14
+  orig: 11, 14
+  offset: 0, 0
+  index: -1

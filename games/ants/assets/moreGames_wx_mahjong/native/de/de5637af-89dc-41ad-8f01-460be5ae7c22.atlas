@@ -1,0 +1,27 @@
+
+out.png
+size: 338,238
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+g
+  rotate: false
+  xy: 2, 2
+  size: 237, 234
+  orig: 239, 235
+  offset: 2, 0
+  index: -1
+gq
+  rotate: false
+  xy: 241, 141
+  size: 95, 95
+  orig: 95, 95
+  offset: 0, 0
+  index: -1
+lizi
+  rotate: false
+  xy: 241, 51
+  size: 87, 88
+  orig: 87, 88
+  offset: 0, 0
+  index: -1

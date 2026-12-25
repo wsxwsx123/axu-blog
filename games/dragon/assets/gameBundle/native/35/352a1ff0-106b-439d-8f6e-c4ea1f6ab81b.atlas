@@ -1,0 +1,54 @@
+unlock.png
+size: 512,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+unlock_00
+  rotate: false
+  xy: 2, 2
+  size: 34, 44
+  orig: 34, 44
+  offset: 0, 0
+  index: -1
+unlock_01
+  rotate: false
+  xy: 40, 2
+  size: 34, 47
+  orig: 34, 47
+  offset: 0, 0
+  index: -1
+unlock_02
+  rotate: false
+  xy: 78, 2
+  size: 34, 50
+  orig: 34, 50
+  offset: 0, 0
+  index: -1
+unlock_03
+  rotate: false
+  xy: 116, 2
+  size: 155, 147
+  orig: 155, 147
+  offset: 0, 0
+  index: -1
+unlock_04
+  rotate: false
+  xy: 275, 2
+  size: 142, 140
+  orig: 142, 140
+  offset: 0, 0
+  index: -1
+unlock_05
+  rotate: false
+  xy: 2, 153
+  size: 169, 170
+  orig: 169, 170
+  offset: 0, 0
+  index: -1
+unlock_06
+  rotate: false
+  xy: 175, 153
+  size: 193, 171
+  orig: 193, 171
+  offset: 0, 0
+  index: -1

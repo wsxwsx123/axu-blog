@@ -1,0 +1,62 @@
+
+victory_ribbons.png
+size: 76,117
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Confetti_01
+  rotate: false
+  xy: 36, 74
+  size: 27, 21
+  orig: 32, 32
+  offset: 3, 4
+  index: -1
+Confetti_04
+  rotate: false
+  xy: 1, 74
+  size: 33, 42
+  orig: 33, 42
+  offset: 0, 0
+  index: -1
+Confetti_06
+  rotate: false
+  xy: 53, 43
+  size: 20, 20
+  orig: 40, 40
+  offset: 10, 10
+  index: -1
+Confetti_09
+  rotate: false
+  xy: 28, 43
+  size: 23, 25
+  orig: 32, 32
+  offset: 5, 4
+  index: -1
+Confetti_10
+  rotate: true
+  xy: 1, 43
+  size: 29, 25
+  orig: 29, 25
+  offset: 0, 0
+  index: -1
+Confetti_11
+  rotate: false
+  xy: 35, 1
+  size: 40, 40
+  orig: 50, 50
+  offset: 5, 5
+  index: -1
+Confetti_14
+  rotate: false
+  xy: 23, 1
+  size: 10, 10
+  orig: 40, 40
+  offset: 15, 15
+  index: -1
+Confetti_17
+  rotate: false
+  xy: 1, 1
+  size: 20, 20
+  orig: 30, 30
+  offset: 5, 5
+  index: -1
