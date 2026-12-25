@@ -5,7 +5,7 @@ const memoSeed = [
     id: "m1",
     date: "2026.12.23",
     mood: "✨ 折腾中",
-    text: "给小站加了悬浮毛玻璃导航、自定义外观菜单，还顺手塞进了一个拼豆像素画板和 8-bit 音效合成器。做自己的主页就像装修秘密基地，越改越上头。",
+    text: "给小站加了悬浮毛玻璃导航和自定义外观菜单。做自己的主页就像装修秘密基地，越改越上头。",
     tags: ["博客折腾", "UI美化"],
     likes: 12,
   },
@@ -144,64 +144,6 @@ const usesSections = [
   },
 ];
 
-const pixelPalette = [
-  { name: "炭黑", hex: "#16171f" },
-  { name: "酸橙绿", hex: "#d8ff23" },
-  { name: "珊瑚红", hex: "#ff5d6c" },
-  { name: "晴空蓝", hex: "#4ea8ff" },
-  { name: "香芋紫", hex: "#9b87ff" },
-  { name: "蜜桃粉", hex: "#ff9ed2" },
-  { name: "柠檬黄", hex: "#ffd84d" },
-  { name: "薄荷绿", hex: "#2cd497" },
-  { name: "暖橘色", hex: "#ff8c42" },
-  { name: "奶白色", hex: "#ffffff" },
-];
-
-const pixelPresets = {
-  cat: [
-    "............",
-    "..0......0..",
-    ".050....050.",
-    ".0000000000.",
-    ".0999999990.",
-    ".0909999090.",
-    ".0999559990.",
-    "..09999990..",
-    "...001100...",
-    "..01111110..",
-    "..01111110..",
-    "...00..00...",
-  ],
-  heart: [
-    "............",
-    "..222..222..",
-    ".2252222222.",
-    ".2592222222.",
-    ".2222222222.",
-    ".2222222222.",
-    "..22222222..",
-    "...222222...",
-    "....2222....",
-    ".....22.....",
-    "............",
-    "............",
-  ],
-  smile: [
-    "............",
-    "...666666...",
-    "..66666666..",
-    ".6666666666.",
-    ".6606666066.",
-    ".6606666066.",
-    ".6666666666.",
-    ".6606666066.",
-    "..66000066..",
-    "...666666...",
-    "............",
-    "............",
-  ],
-};
-
 function exploreStripView() {
   return `<section class="explore-strip">
     <div class="bar">
@@ -212,7 +154,7 @@ function exploreStripView() {
       <a class="explore-card" href="#lab">
         <div class="explore-top"><span>🧪</span><i>↗</i></div>
         <b>互动实验室</b>
-        <p>亲手画一张 12×12 拼豆像素画、按 8-bit 复古音效垫，或摇一个随机小游戏点子。</p>
+        <p>来窗边摸摸小猫，陪它追毛线球，或摇一个小游戏点子。</p>
       </a>
       <a class="explore-card" href="#timeline">
         <div class="explore-top"><span>✨</span><i>↗</i></div>
@@ -229,72 +171,15 @@ function exploreStripView() {
 }
 
 function labView() {
-  const swatches = pixelPalette
-    .map(
-      (c, i) =>
-        `<button type="button" class="swatch" data-color="${c.hex}" title="${c.name}" aria-label="${c.name}" aria-pressed="${i === 1 ? "true" : "false"}" style="background:${c.hex}"></button>`,
-    )
-    .join("");
-  const cells = Array.from(
-    { length: 144 },
-    (_, i) => `<div class="pixel-cell" data-idx="${i}"></div>`,
-  ).join("");
-
   return `<section class="page-shell">
     <div class="page-hero">
       <div class="label">PLAYGROUND LAB / 互动实验室</div>
-      <h2>灵感小玩具箱</h2>
-      <p>写代码做游戏之余攒下来的一些浏览器小玩具，全部纯前端实时运行——画个拼豆、按几个复古音效，或者摇一个奇怪的新游戏脑洞。</p>
+      <h2>来陪小猫玩一会儿</h2>
+      <p>摸摸它的脑袋，拖着毛线球跑一圈。等它睡着了，再摇个新游戏点子。</p>
     </div>
     <div class="lab-grid">
-      <section class="lab-card">
-        <div class="lab-card-head">
-          <div>
-            <h3>拼豆像素画板</h3>
-            <p class="lab-card-sub">点击或按住拖动填色，支持切换预设与导出高清 PNG</p>
-          </div>
-          <span class="lab-badge">12 × 12 BEADS</span>
-        </div>
-        <div class="pixel-wrap">
-          <div class="pixel-palette" id="pixelPalette">
-            ${swatches}
-            <button type="button" class="swatch eraser" data-color="" title="橡皮擦" aria-label="橡皮擦" aria-pressed="false"></button>
-          </div>
-          <div class="pixel-board" id="pixelBoard">${cells}</div>
-          <div class="lab-actions">
-            <button type="button" class="lab-btn" data-preset="cat">🐱 小猫预设</button>
-            <button type="button" class="lab-btn" data-preset="heart">❤️ 爱心</button>
-            <button type="button" class="lab-btn" data-preset="smile">😊 笑脸</button>
-            <button type="button" class="lab-btn" id="pixelClear">清空</button>
-            <button type="button" class="lab-btn primary" id="pixelExport">导出 PNG ↓</button>
-          </div>
-        </div>
-      </section>
-
+      ${kittenView()}
       <div class="lab-stack">
-        <section class="lab-card">
-          <div class="lab-card-head">
-            <div>
-              <h3>8-bit 复古音效合成器</h3>
-              <p class="lab-card-sub">纯 Web Audio API 实时波形合成，无需音频文件</p>
-            </div>
-            <span class="lab-badge">WEB AUDIO</span>
-          </div>
-          <div class="sfx-grid" id="sfxGrid">
-            <button type="button" class="sfx-pad" data-sfx="jump"><span>🦘</span><b>跳跃</b><small>Jump</small></button>
-            <button type="button" class="sfx-pad" data-sfx="coin"><span>🪙</span><b>金币</b><small>Coin</small></button>
-            <button type="button" class="sfx-pad" data-sfx="hit"><span>💥</span><b>命中</b><small>Hit</small></button>
-            <button type="button" class="sfx-pad" data-sfx="power"><span>⚡</span><b>升级</b><small>PowerUp</small></button>
-            <button type="button" class="sfx-pad" data-sfx="win"><span>🏆</span><b>通关</b><small>Victory</small></button>
-            <button type="button" class="sfx-pad" data-sfx="hiss"><span>🐱</span><b>哈气</b><small>Cat Hiss</small></button>
-          </div>
-          <label class="sfx-control">
-            <span>音调倍率</span>
-            <input type="range" id="sfxPitch" min="0.6" max="1.6" step="0.05" value="1" />
-            <b id="sfxPitchVal">1.00x</b>
-          </label>
-        </section>
-
         <section class="lab-card">
           <div class="lab-card-head">
             <div>
@@ -319,233 +204,14 @@ function labView() {
 }
 
 function bindLab() {
-  // 1. Pixel / Perler Bead Board
-  const board = document.getElementById("pixelBoard");
-  const palette = document.getElementById("pixelPalette");
-  if (board && palette) {
-    let activeColor = pixelPalette[1].hex;
-    let painting = false;
-    const cells = Array.from(board.querySelectorAll(".pixel-cell"));
-
-    function paintCell(cell) {
-      if (!cell || !cell.classList.contains("pixel-cell")) return;
-      if (activeColor) {
-        cell.style.backgroundColor = activeColor;
-        cell.dataset.color = activeColor;
-        cell.classList.add("filled");
-      } else {
-        cell.style.backgroundColor = "";
-        delete cell.dataset.color;
-        cell.classList.remove("filled");
-      }
-    }
-
-    function applyPreset(name) {
-      const pattern = pixelPresets[name];
-      if (!pattern) return;
-      cells.forEach((cell, i) => {
-        const ch = pattern[Math.floor(i / 12)][i % 12];
-        if (ch === ".") {
-          cell.style.backgroundColor = "";
-          delete cell.dataset.color;
-          cell.classList.remove("filled");
-        } else {
-          const hex = pixelPalette[Number(ch)]?.hex || "#16171f";
-          cell.style.backgroundColor = hex;
-          cell.dataset.color = hex;
-          cell.classList.add("filled");
-        }
-      });
-    }
-
-    applyPreset("cat");
-
-    palette.addEventListener("click", (e) => {
-      const btn = e.target.closest(".swatch");
-      if (!btn) return;
-      activeColor = btn.dataset.color;
-      for (const s of palette.querySelectorAll(".swatch")) {
-        s.setAttribute("aria-pressed", s === btn ? "true" : "false");
-      }
-    });
-
-    board.addEventListener("pointerdown", (e) => {
-      const cell = e.target.closest(".pixel-cell");
-      if (!cell) return;
-      e.preventDefault();
-      painting = true;
-      paintCell(cell);
-    });
-
-    board.addEventListener("pointermove", (e) => {
-      if (!painting) return;
-      const el = document.elementFromPoint(e.clientX, e.clientY);
-      paintCell(el?.closest(".pixel-cell"));
-    });
-
-    window.addEventListener(
-      "pointerup",
-      () => {
-        painting = false;
-      },
-      { passive: true },
-    );
-
-    for (const btn of document.querySelectorAll("[data-preset]")) {
-      btn.addEventListener("click", () => applyPreset(btn.dataset.preset));
-    }
-
-    document.getElementById("pixelClear")?.addEventListener("click", () => {
-      cells.forEach((cell) => {
-        cell.style.backgroundColor = "";
-        delete cell.dataset.color;
-        cell.classList.remove("filled");
-      });
-    });
-
-    document.getElementById("pixelExport")?.addEventListener("click", () => {
-      const out = document.createElement("canvas");
-      const size = 480;
-      const step = size / 12;
-      out.width = size;
-      out.height = size;
-      const ctx = out.getContext("2d");
-      ctx.fillStyle =
-        document.documentElement.dataset.theme === "dark"
-          ? "#181a24"
-          : "#f6f7fc";
-      ctx.fillRect(0, 0, size, size);
-      cells.forEach((cell, i) => {
-        const col = cell.dataset.color;
-        if (!col) return;
-        const x = (i % 12) * step + step / 2;
-        const y = Math.floor(i / 12) * step + step / 2;
-        ctx.fillStyle = col;
-        ctx.beginPath();
-        ctx.arc(x, y, step * 0.43, 0, Math.PI * 2);
-        ctx.fill();
-        ctx.fillStyle = "rgba(0,0,0,0.14)";
-        ctx.beginPath();
-        ctx.arc(x, y, step * 0.14, 0, Math.PI * 2);
-        ctx.fill();
-      });
-      const link = document.createElement("a");
-      link.download = "axu-perler-pixel.png";
-      link.href = out.toDataURL("image/png");
-      link.click();
-    });
-  }
-
-  // 2. 8-bit Web Audio SFX Synth
-  const sfxGrid = document.getElementById("sfxGrid");
-  const pitchSlider = document.getElementById("sfxPitch");
-  const pitchVal = document.getElementById("sfxPitchVal");
-  if (sfxGrid && pitchSlider) {
-    let audioCtx = null;
-    const getCtx = () => {
-      if (!audioCtx) {
-        const AC = window.AudioContext || window.webkitAudioContext;
-        if (AC) audioCtx = new AC();
-      }
-      if (audioCtx?.state === "suspended") audioCtx.resume();
-      return audioCtx;
-    };
-
-    pitchSlider.addEventListener("input", () => {
-      pitchVal.textContent = Number(pitchSlider.value).toFixed(2) + "x";
-    });
-
-    function playSfx(type) {
-      const ctx = getCtx();
-      if (!ctx) return;
-      const now = ctx.currentTime;
-      const mult = Number(pitchSlider.value) || 1;
-      const gain = ctx.createGain();
-      gain.connect(ctx.destination);
-
-      if (type === "hiss") {
-        const bufSize = Math.floor(ctx.sampleRate * 0.22);
-        const buf = ctx.createBuffer(1, bufSize, ctx.sampleRate);
-        const data = buf.getChannelData(0);
-        for (let i = 0; i < bufSize; i++) data[i] = Math.random() * 2 - 1;
-        const noise = ctx.createBufferSource();
-        noise.buffer = buf;
-        const filter = ctx.createBiquadFilter();
-        filter.type = "bandpass";
-        filter.frequency.setValueAtTime(2400 * mult, now);
-        filter.Q.value = 1.6;
-        gain.gain.setValueAtTime(0.24, now);
-        gain.gain.exponentialRampToValueAtTime(0.001, now + 0.22);
-        noise.connect(filter).connect(gain);
-        noise.start(now);
-        return;
-      }
-
-      const osc = ctx.createOscillator();
-      osc.connect(gain);
-
-      if (type === "jump") {
-        osc.type = "square";
-        osc.frequency.setValueAtTime(220 * mult, now);
-        osc.frequency.exponentialRampToValueAtTime(640 * mult, now + 0.14);
-        gain.gain.setValueAtTime(0.14, now);
-        gain.gain.exponentialRampToValueAtTime(0.001, now + 0.16);
-        osc.start(now);
-        osc.stop(now + 0.17);
-      } else if (type === "coin") {
-        osc.type = "square";
-        osc.frequency.setValueAtTime(988 * mult, now);
-        osc.frequency.setValueAtTime(1319 * mult, now + 0.07);
-        gain.gain.setValueAtTime(0.14, now);
-        gain.gain.exponentialRampToValueAtTime(0.001, now + 0.28);
-        osc.start(now);
-        osc.stop(now + 0.29);
-      } else if (type === "hit") {
-        osc.type = "sawtooth";
-        osc.frequency.setValueAtTime(180 * mult, now);
-        osc.frequency.exponentialRampToValueAtTime(52 * mult, now + 0.13);
-        gain.gain.setValueAtTime(0.2, now);
-        gain.gain.exponentialRampToValueAtTime(0.001, now + 0.14);
-        osc.start(now);
-        osc.stop(now + 0.15);
-      } else if (type === "power") {
-        osc.type = "triangle";
-        [330, 440, 554, 659, 880].forEach((f, idx) => {
-          osc.frequency.setValueAtTime(f * mult, now + idx * 0.055);
-        });
-        gain.gain.setValueAtTime(0.18, now);
-        gain.gain.exponentialRampToValueAtTime(0.001, now + 0.34);
-        osc.start(now);
-        osc.stop(now + 0.35);
-      } else if (type === "win") {
-        osc.type = "square";
-        [523, 659, 784, 1046].forEach((f, idx) => {
-          osc.frequency.setValueAtTime(f * mult, now + idx * 0.085);
-        });
-        gain.gain.setValueAtTime(0.13, now);
-        gain.gain.exponentialRampToValueAtTime(0.001, now + 0.45);
-        osc.start(now);
-        osc.stop(now + 0.46);
-      }
-    }
-
-    sfxGrid.addEventListener("click", (e) => {
-      const pad = e.target.closest(".sfx-pad");
-      if (!pad) return;
-      playSfx(pad.dataset.sfx);
-      pad.classList.add("firing");
-      setTimeout(() => pad.classList.remove("firing"), 140);
-    });
-  }
-
-  // 3. Game Idea Slot Machine
+  bindKitten();
   const rollBtn = document.getElementById("rollIdea");
   if (rollBtn) {
     const mechs = [
       "三消合成",
       "物理弹射",
       "一笔画挪车",
-      "拼豆填色",
+      "黑洞吞噬",
       "肉鸽爬塔",
       "节奏格挡",
       "传送带分拣",

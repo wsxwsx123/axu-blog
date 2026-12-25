@@ -10,6 +10,7 @@
     <link rel="stylesheet" href="pages.css" />
     <script src="published/data.js"></script>
     <script src="published/view.js"></script>
+    <script src="kitten.js"></script>
     <script src="pages.js"></script>
     <script src="theme.js"></script>
     <style>
@@ -1335,10 +1336,14 @@
         }
       }
 
-      @media (max-width: 380px) {
-        .brand img {
-          display: none;
-        }
+      @media (max-width: 455px) {
+        .brand {font-size:0;gap:0}
+        nav > a:not(.pill) {padding-inline:5px}
+        header {padding-inline:7px}
+      }
+      @media (max-width: 350px) {
+        nav > a:not(.pill) {padding-inline:3px}
+        nav .pill {padding-inline:5px}
       }
     </style>
     <link rel="stylesheet" href="theme.css" />

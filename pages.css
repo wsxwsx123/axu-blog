@@ -66,7 +66,7 @@
 /* Lab Bento Grid */
 .lab-grid {
   display: grid;
-  grid-template-columns: 1.2fr 1fr;
+  grid-template-columns: minmax(0,1.5fr) minmax(340px,1fr);
   gap: 20px;
   align-items: start;
 }
@@ -118,98 +118,6 @@
   white-space: nowrap;
 }
 
-/* 1. Pixel / Perler Bead Board */
-.pixel-wrap {
-  display: flex;
-  flex-direction: column;
-  gap: 14px;
-}
-
-.pixel-palette {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 8px;
-}
-
-.swatch {
-  width: 28px;
-  height: 28px;
-  border-radius: 50%;
-  border: 2px solid rgba(0, 0, 0, 0.14);
-  transition:
-    transform 0.15s ease,
-    box-shadow 0.15s ease;
-  position: relative;
-}
-
-.swatch:hover {
-  transform: scale(1.12);
-}
-
-.swatch[aria-pressed="true"] {
-  transform: scale(1.14);
-  box-shadow:
-    0 0 0 2px var(--bg),
-    0 0 0 4px var(--ink);
-}
-
-.swatch.eraser {
-  background: repeating-conic-gradient(#d8dae5 0% 25%, #fff 0% 50%) 50% / 10px
-    10px;
-}
-
-.pixel-board {
-  display: grid;
-  grid-template-columns: repeat(12, 1fr);
-  gap: 3px;
-  padding: 12px;
-  border-radius: 18px;
-  background: var(--surface-inset);
-  border: 1px solid var(--border);
-  aspect-ratio: 1;
-  max-width: 440px;
-  width: 100%;
-  margin: 0 auto;
-  user-select: none;
-  touch-action: none;
-}
-
-.pixel-cell {
-  border-radius: 50%;
-  background: var(--surface-strong);
-  border: 1px solid var(--border);
-  cursor: crosshair;
-  transition:
-    transform 0.12s ease,
-    background-color 0.08s ease;
-  position: relative;
-}
-
-.pixel-cell::after {
-  content: "";
-  position: absolute;
-  inset: 31%;
-  border-radius: 50%;
-  background: rgba(0, 0, 0, 0.1);
-  opacity: 0;
-  transition: opacity 0.12s ease;
-}
-
-.pixel-cell.filled {
-  border-color: rgba(0, 0, 0, 0.14);
-  box-shadow: inset 0 -2px 3px rgba(0, 0, 0, 0.15);
-}
-
-.pixel-cell.filled::after {
-  opacity: 1;
-}
-
-.pixel-cell:hover {
-  transform: scale(1.12);
-  z-index: 1;
-}
-
 .lab-actions {
   display: flex;
   flex-wrap: wrap;
@@ -246,76 +154,68 @@
   filter: brightness(0.96);
 }
 
-/* 2. 8-bit SFX Synth */
-.sfx-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 10px;
-  margin-bottom: 14px;
+.kitten {min-width:0;padding:clamp(14px,2vw,24px)}
+.pet-top,.pet-controls,.pet-meters,.kitten form:not([hidden]) {display:flex;align-items:center;gap:10px}
+.pet-top {margin-bottom:16px;flex-wrap:wrap}
+.pet-top h3 {margin:0;overflow-wrap:anywhere}
+.pet-top .lab-btn {padding:4px 10px;font-size:12px}
+.pet-love {margin-left:auto;color:var(--ink-muted);font-size:13px;font-weight:700}
+.pet-love::first-letter {color:#f16983}
+.kitten form {margin-bottom:12px}
+.kitten input {min-width:0;flex:1;border:1px solid var(--border-strong);border-radius:12px;padding:8px 12px;background:var(--surface-inset);color:var(--ink);font-size:16px}
+.pet-room {position:relative;overflow:hidden;border-radius:20px;isolation:isolate;user-select:none}
+.pet-room {aspect-ratio:5/3;background:#ffdfba url("stickers/kitten-room.webp") center/cover}
+.pet-room button {position:absolute;padding:0;border:0;box-shadow:none;background:transparent;touch-action:none;transform:translate(-50%,-50%);border-radius:50%}
+.pet-hit {left:50%;top:51%;width:42%;aspect-ratio:1;transition:left .32s ease-out;cursor:grab}
+.pet-hit::before {content:"";position:absolute;inset:83% 5% 1%;background:radial-gradient(ellipse,#65371478,transparent 70%)}
+.pet-sprite {position:absolute;inset:0;background:url("stickers/kitten-poses.webp") 0 0/300% 200% no-repeat;filter:drop-shadow(0 4px 3px #60341e29);pointer-events:none}
+.kitten[data-action=pat] .pet-sprite {background-position:50% 0}
+.kitten[data-action=eat] .pet-sprite {background-position:100% 0}
+.kitten[data-action=play] .pet-sprite {background-position:0 100%}
+.kitten[data-action=play] .reverse .pet-sprite {transform:scaleX(-1)}
+.kitten[data-action=sleep] .pet-sprite {background-position:50% 100%}
+.kitten[data-action=wave] .pet-sprite {background-position:100% 100%}
+.kitten[data-action=play] .pet-ball svg {animation:kitRoll .8s linear infinite}
+.pet-z {display:none;position:absolute;top:21%;right:6%;color:#6d4863;font-weight:bold;font-size:24px}
+.kitten[data-action=sleep] .pet-z {display:block;animation:kitFloat 2s ease-out infinite}
+.pet-hit:active,.pet-ball:active {cursor:grabbing}
+.pet-ball {width:14%;top:83%;left:86%;cursor:grab;transition:left .55s ease,top .35s}
+.pet-ball svg {width:100%;display:block;filter:drop-shadow(0 4px 0 #873f4033);transition:transform .25s}
+.pet-ball:hover svg {transform:rotate(-16deg)}
+.pet-room.dragging .pet-ball {transition:none}
+.pet-say {position:absolute;top:4%;left:50%;transform:translateX(-50%);padding:6px 13px;border-radius:18px;background:#fffef6;color:#57362e;box-shadow:0 3px 0 #a15a3926;font-size:clamp(11px,1.1vw,14px);font-weight:700;white-space:nowrap;max-width:96%;overflow:hidden;text-overflow:ellipsis;pointer-events:none}
+
+.pet-heart {position:absolute;top:30%;color:#f04766;font-size:30px;pointer-events:none;animation:kitFloat 1s ease-out forwards}
+.pet-controls {margin-top:15px;gap:8px}
+.pet-controls button {flex:1;min-height:43px;padding:7px 0;border-radius:14px;border:1px solid var(--border);font-size:14px;font-weight:700;color:#3c302c;transition:transform .18s}
+.pet-controls button:hover {transform:translateY(-2px)}
+.pet-controls button:active {transform:scale(.95)}
+.pet-controls button:nth-child(1) {background:#ffd1cc}
+.pet-controls button:nth-child(2) {background:#ffe0a3}
+.pet-controls button:nth-child(3) {background:#b7ecd9}
+.pet-controls button:nth-child(4) {background:#ddd7ff}
+.pet-meters {margin-top:16px;gap:5%}
+.pet-meters label {flex:1;display:grid;grid-template-columns:1fr auto;font-size:12px;color:var(--ink-muted);font-weight:600;gap:4px;min-width:0;font-variant-numeric:tabular-nums}
+.pet-meters meter {grid-column:1/-1;grid-row:2;width:100%;height:8px;appearance:none;border:0;background:var(--surface-inset);border-radius:10px;overflow:hidden;--fill:#f2a255}
+.pet-meters label:nth-child(2) meter {--fill:#f0798c}
+.pet-meters label:nth-child(3) meter {--fill:#55b79c}
+.pet-meters meter::-webkit-meter-bar {background:transparent;border:0}
+.pet-meters meter::-webkit-meter-optimum-value {background:var(--fill);border-radius:8px;transition:width .35s}
+.pet-meters meter::-moz-meter-bar {background:var(--fill)}
+@keyframes kitRoll {to {transform:rotate(360deg)}}
+@keyframes kitFloat {from {transform:translateY(0);opacity:1}to {transform:translateY(-50px);opacity:0}}
+@media (prefers-reduced-motion:reduce) {
+  .kitten * {animation:none!important;transition:none!important}
+}
+@media (max-width:560px) {
+  .kitten .pet-top h3 {font-size:17px}
+  .pet-controls button {font-size:13px}
+  .pet-controls,.pet-top {gap:6px}
+  .pet-say {top:3%;padding:4px 10px}
+  .lab-card-head {flex-wrap:wrap}
 }
 
-.sfx-pad {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 4px;
-  padding: 13px 14px;
-  border-radius: 16px;
-  background: var(--surface-inset);
-  border: 1px solid var(--border);
-  text-align: left;
-  transition:
-    transform 0.14s ease,
-    background 0.16s ease,
-    border-color 0.16s ease;
-}
-
-.sfx-pad:hover {
-  background: var(--nav-active);
-  border-color: var(--border-strong);
-  transform: translateY(-2px);
-}
-
-.sfx-pad:active,
-.sfx-pad.firing {
-  transform: scale(0.96);
-  background: var(--lime);
-  color: #111218;
-  border-color: transparent;
-}
-
-.sfx-pad span {
-  font-size: 19px;
-}
-
-.sfx-pad b {
-  font-size: 14px;
-}
-
-.sfx-pad small {
-  font-size: 11px;
-  opacity: 0.68;
-}
-
-.sfx-control {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  font-size: 13px;
-  color: var(--ink-muted);
-  padding: 10px 14px;
-  border-radius: 14px;
-  background: var(--surface-inset);
-  font-variant-numeric: tabular-nums;
-}
-
-.sfx-control input[type="range"] {
-  flex: 1;
-  accent-color: #8b76ff;
-  cursor: pointer;
-}
-
-/* 3. Game Idea Slot Machine */
+/* Game Idea Slot Machine */
 .idea-slots {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -695,14 +595,7 @@
 }
 
 @media (max-width: 560px) {
-  .sfx-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
   .idea-slots {
     grid-template-columns: 1fr;
-  }
-  .pixel-board {
-    padding: 8px;
-    gap: 2px;
   }
 }
