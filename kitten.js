@@ -9,6 +9,7 @@ function kittenView() {
     <form id="petForm" hidden><input aria-label="小猫的名字" required maxlength="10" autocomplete="off">
       <button class="lab-btn primary">确定</button><button type="button" class="lab-btn">取消</button></form>
     <div class="pet-room">
+      <button class="pet-turn" title="左右拖动旋转小猫，点击转动 90 度" aria-label="旋转小猫">↻ 360°</button>
       <button class="pet-hit" aria-label="摸摸小猫"><span class="pet-sprite"></span><span class="pet-z" aria-hidden="true">z Z</span></button>
       <button class="pet-ball" aria-label="拖动毛线球或点击让小猫追球">
         <svg viewBox="0 0 70 70" fill="none" stroke="#b84463" stroke-width="3.5" stroke-linecap="round"><path d="M32 52Q15 67 3 54"/><circle cx="37" cy="34" r="26" fill="#ff879c"/><path d="M14 23Q47 19 55 51M12 31Q38 28 48 57M13 41Q33 38 39 59M26 23Q35 12 48 12M39 29Q48 16 58 19M48 36L62 30"/><path d="M18 19L26 14" stroke="#ffd1d2"/></svg>
@@ -27,6 +28,11 @@ function bindKitten() {
   const root = document.querySelector(".kitten");
   const get = selector => root.querySelector(selector);
   const room = get(".pet-room"), ball = get(".pet-ball"), hit = get(".pet-hit");
+  let model;
+  import("./kitten-3d.js").then(({mount})=>{
+    if (root.isConnected) model=mount(root);
+  }).catch(err=>console.warn("Interactive illustration fallback",err));
+  root.disposePet=()=>{clearTimeout(timer);model?.dispose()};
   const key = "axu.kitten.v1";
   let state = {name:"年糕",love:0,food:58,joy:68,energy:82,saved:Date.now()};
   try {
@@ -54,12 +60,13 @@ function bindKitten() {
   let timer, dragging = false, lastPat = 0, position = 50;
   function move(x) {
     position = clamp(x,22,78);
-    hit.style.left = position+"%";
+    if(!model) hit.style.left = position+"%";
   }
   function say(text) { get(".pet-say").textContent = text; }
   function react(action, message, duration=1700) {
     clearTimeout(timer);
     root.dataset.action = action;
+    model?.cue(action);
     get('[data-pet="sleep"]').textContent=action==="sleep"?"叫醒它":"打个盹";
     say(message);
     timer = setTimeout(()=>{
@@ -95,7 +102,8 @@ function bindKitten() {
       state.energy-=10; state.food=clamp(state.food-6); state.joy=clamp(state.joy+16);
       const target = parseFloat(ball.style.left || "86")>50 ? 14 : 86;
       hit.classList.toggle("reverse",target<50);
-      ball.style.left=target+"%"; ball.style.top="83%";
+      if(!model){ball.style.left=target+"%"; ball.style.top="83%"}
+      model?.toss(target);
       move(target>50?70:30);
       react("play","抓到啦！拖动球试试。",2200);
     } else if (action==="sleep") {
@@ -105,10 +113,33 @@ function bindKitten() {
     state.love++;
     refresh();
   }
-  for (const b of root.querySelectorAll("[data-pet]")) b.onclick=()=>act(b.dataset.pet);
-  hit.onclick=()=>act("pat");
-  hit.onpointermove=e=>{if(e.buttons===1)act("pat")};
-  hit.onpointerenter=e=>{if(e.pointerType==="mouse" && root.dataset.action==="idle")react("wave","嗨，碰个爪！",1200)};
+  for (const b of root.querySelectorAll("[data-pet]")) {
+    let touchAt=-Infinity;
+    b.onpointerup=e=>{
+      if(e.pointerType!=="touch"||!e.isPrimary||document.elementFromPoint(e.clientX,e.clientY)!==b)return;
+      touchAt=performance.now();act(b.dataset.pet);
+    };
+    b.onclick=e=>{if(!e.detail||performance.now()-touchAt>550)act(b.dataset.pet)};
+  }
+  hit.onclick=e=>{if(!e.detail)act("pat")};
+  hit.onpointerdown=e=>{
+    if(!e.isPrimary || e.button!==0)return;
+    hit.setPointerCapture(e.pointerId);
+    model?.look(e); act("pat");
+  };
+  hit.onpointermove=e=>{if(hit.hasPointerCapture(e.pointerId) && e.buttons===1)act("pat")};
+  room.onpointermove=e=>model?.look(e);
+  room.onpointerleave=()=>model?.relax();
+  const turn=get(".pet-turn");
+  let turnX=0,turnDistance=0;
+  turn.onpointerdown=e=>{turnX=e.clientX;turnDistance=0;turn.setPointerCapture(e.pointerId)};
+  turn.onpointermove=e=>{
+    if(!turn.hasPointerCapture(e.pointerId))return;
+    const delta=e.clientX-turnX;turnDistance+=Math.abs(delta);turnX=e.clientX;
+    model?.turn(delta/room.clientWidth);
+  };
+  turn.onclick=e=>{if(!e.detail||turnDistance<5)model?.turn(.25)};
+  hit.onpointerenter=e=>{if(!model && e.pointerType==="mouse" && root.dataset.action==="idle")react("wave","嗨，碰个爪！",1200)};
   let start;
   ball.onpointerdown=e=>{
     if (!e.isPrimary || e.button!==0) return;
@@ -123,7 +154,9 @@ function bindKitten() {
     room.classList.add("dragging");
     const rect=room.getBoundingClientRect();
     const x=clamp(100*(e.clientX-rect.left)/rect.width,7,93);
-    ball.style.left=x+"%"; ball.style.top=clamp(100*(e.clientY-rect.top)/rect.height,15,88)+"%";
+    const y=clamp(100*(e.clientY-rect.top)/rect.height,15,88);
+    if(model)model.drag(x,y);
+    else {ball.style.left=x+"%"; ball.style.top=y+"%"}
     const left=x<position;
     hit.classList.toggle("reverse",left);
     move(x+(left?11:-11)); say("别跑，等我一下！");
@@ -133,7 +166,8 @@ function bindKitten() {
     if(!dragging) return;
     dragging=false;
     room.classList.remove("dragging");
-    ball.style.top="84%";
+    if(model)model.release();
+    else ball.style.top="84%";
     state.love++; state.energy=clamp(state.energy-5); state.food=clamp(state.food-3); state.joy=clamp(state.joy+10);
     refresh(); react("play","扑到了！再来一次？");
   };

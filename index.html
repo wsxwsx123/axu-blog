@@ -1674,6 +1674,7 @@
       }
 
       function render() {
+        document.querySelector(".kitten")?.disposePet?.();
         const [key, day] = location.hash.slice(1).split("/");
         showDay(key === "online" || key.startsWith("release-") ? day : null);
         setActiveNav(key);
