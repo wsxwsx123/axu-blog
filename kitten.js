@@ -29,7 +29,7 @@ function bindKitten() {
   const get = selector => root.querySelector(selector);
   const room = get(".pet-room"), ball = get(".pet-ball"), hit = get(".pet-hit");
   let model;
-  import("./kitten-3d.js?v=blender").then(async ({mount})=>{
+  import("./kitten-3d.js?v=meshopt").then(async ({mount})=>{
     if (root.isConnected) model=await mount(root);
   }).catch(err=>console.warn("Interactive illustration fallback",err));
   root.disposePet=()=>{clearTimeout(timer);model?.dispose()};
