@@ -1,0 +1,34 @@
+
+frozen.png
+size: 454,267
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+snowflake1
+  rotate: true
+  xy: 393, 143
+  size: 61, 57
+  orig: 68, 61
+  offset: 7, 0
+  index: -1
+snowflake2
+  rotate: false
+  xy: 393, 206
+  size: 59, 59
+  orig: 66, 66
+  offset: 5, 4
+  index: -1
+snowflake3
+  rotate: false
+  xy: 393, 131
+  size: 9, 10
+  orig: 10, 11
+  offset: 0, 1
+  index: -1
+w
+  rotate: false
+  xy: 2, 2
+  size: 389, 263
+  orig: 400, 263
+  offset: 11, 0
+  index: -1

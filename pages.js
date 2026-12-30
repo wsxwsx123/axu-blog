@@ -39,7 +39,7 @@ const milestones = [
   {
     date: "2026.12",
     title: "阿旭的小站 2.0 上线",
-    desc: "整合 WebGL 流体、Matter.js 物理贴纸、7 款可在线试玩的小游戏、多平台数据看板与互动实验室。",
+    desc: "整合 WebGL 流体、Matter.js 物理贴纸、8 款可在线试玩的小游戏、多平台数据看板与互动实验室。",
   },
   {
     date: "2026.11",

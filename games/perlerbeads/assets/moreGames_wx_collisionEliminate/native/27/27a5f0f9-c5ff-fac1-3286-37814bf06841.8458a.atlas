@@ -1,0 +1,48 @@
+
+bao.png
+size: 315,480
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bz_00
+  rotate: false
+  xy: 161, 327
+  size: 152, 151
+  orig: 168, 171
+  offset: 9, 10
+  index: -1
+bz_01
+  rotate: true
+  xy: 2, 2
+  size: 151, 160
+  orig: 168, 171
+  offset: 7, 4
+  index: -1
+bz_02
+  rotate: false
+  xy: 160, 159
+  size: 149, 159
+  orig: 168, 171
+  offset: 10, 6
+  index: -1
+bz_03
+  rotate: false
+  xy: 2, 155
+  size: 156, 163
+  orig: 168, 171
+  offset: 7, 7
+  index: -1
+bz_04
+  rotate: true
+  xy: 2, 320
+  size: 158, 157
+  orig: 168, 171
+  offset: 3, 10
+  index: -1
+bz_05
+  rotate: false
+  xy: 164, 13
+  size: 144, 144
+  orig: 168, 171
+  offset: 19, 13
+  index: -1

@@ -1,0 +1,83 @@
+
+fx-sprint.png
+size: 512,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+glow
+  rotate: false
+  xy: 2, 2
+  size: 323, 323
+  orig: 323, 323
+  offset: 0, 0
+  index: -1
+juese
+  rotate: false
+  xy: 330, 2
+  size: 85, 94
+  orig: 85, 94
+  offset: 0, 0
+  index: -1
+dianzan
+  rotate: false
+  xy: 2, 332
+  size: 24, 24
+  orig: 24, 24
+  offset: 0, 0
+  index: -1
+chong
+  rotate: false
+  xy: 42, 332
+  size: 25, 26
+  orig: 25, 26
+  offset: 0, 0
+  index: -1
+ci
+  rotate: false
+  xy: 82, 332
+  size: 24, 26
+  orig: 24, 26
+  offset: 0, 0
+  index: -1
+shi
+  rotate: false
+  xy: 122, 332
+  size: 24, 25
+  orig: 24, 25
+  offset: 0, 0
+  index: -1
+jian
+  rotate: false
+  xy: 162, 332
+  size: 23, 26
+  orig: 23, 26
+  offset: 0, 0
+  index: -1
+caidai_hong
+  rotate: false
+  xy: 202, 332
+  size: 6, 12
+  orig: 6, 12
+  offset: 0, 0
+  index: -1
+caidai_lv
+  rotate: false
+  xy: 242, 332
+  size: 11, 11
+  orig: 11, 11
+  offset: 0, 0
+  index: -1
+caidai_huang
+  rotate: false
+  xy: 282, 332
+  size: 11, 11
+  orig: 11, 11
+  offset: 0, 0
+  index: -1
+caidai_zi
+  rotate: false
+  xy: 322, 332
+  size: 11, 9
+  orig: 11, 9
+  offset: 0, 0
+  index: -1

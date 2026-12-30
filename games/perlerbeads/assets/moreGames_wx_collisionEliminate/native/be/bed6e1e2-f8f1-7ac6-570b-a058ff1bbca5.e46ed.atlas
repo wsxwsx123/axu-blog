@@ -1,0 +1,27 @@
+
+xiaochu.png
+size: 164,110
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ic_circle
+  rotate: false
+  xy: 110, 34
+  size: 19, 19
+  orig: 19, 19
+  offset: 0, 0
+  index: -1
+ic_circle_big
+  rotate: false
+  xy: 2, 2
+  size: 106, 106
+  orig: 106, 106
+  offset: 0, 0
+  index: -1
+ic_star
+  rotate: true
+  xy: 110, 55
+  size: 53, 52
+  orig: 57, 56
+  offset: 2, 2
+  index: -1

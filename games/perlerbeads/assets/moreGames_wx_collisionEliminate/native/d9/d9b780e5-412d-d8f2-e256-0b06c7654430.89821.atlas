@@ -1,0 +1,62 @@
+
+she_tou.png
+size: 826,153
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body_snake
+  rotate: true
+  xy: 799, 98
+  size: 53, 25
+  orig: 53, 25
+  offset: 0, 0
+  index: -1
+body_snake2
+  rotate: true
+  xy: 799, 43
+  size: 53, 25
+  orig: 53, 25
+  offset: 0, 0
+  index: -1
+di
+  rotate: false
+  xy: 204, 3
+  size: 187, 148
+  orig: 187, 149
+  offset: 0, 0
+  index: -1
+head_02
+  rotate: false
+  xy: 2, 2
+  size: 200, 149
+  orig: 200, 149
+  offset: 0, 0
+  index: -1
+shetou
+  rotate: true
+  xy: 755, 23
+  size: 128, 20
+  orig: 128, 20
+  offset: 0, 0
+  index: -1
+shetou2
+  rotate: true
+  xy: 777, 23
+  size: 128, 20
+  orig: 128, 20
+  offset: 0, 0
+  index: -1
+tou
+  rotate: false
+  xy: 393, 2
+  size: 179, 149
+  orig: 179, 149
+  offset: 0, 0
+  index: -1
+tou2
+  rotate: false
+  xy: 574, 2
+  size: 179, 149
+  orig: 179, 149
+  offset: 0, 0
+  index: -1

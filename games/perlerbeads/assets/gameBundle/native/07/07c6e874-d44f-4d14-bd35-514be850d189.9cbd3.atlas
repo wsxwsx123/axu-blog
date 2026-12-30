@@ -1,0 +1,41 @@
+
+ani_cd.png
+size: 124,30
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+cd/1/001
+  rotate: false
+  xy: 2, 3
+  size: 24, 25
+  orig: 25, 27
+  offset: 1, 1
+  index: -1
+cd/1/003
+  rotate: true
+  xy: 78, 3
+  size: 25, 21
+  orig: 25, 21
+  offset: 0, 0
+  index: -1
+cd/1/004
+  rotate: true
+  xy: 101, 3
+  size: 25, 21
+  orig: 25, 21
+  offset: 0, 0
+  index: -1
+cd/1/005
+  rotate: true
+  xy: 28, 2
+  size: 26, 23
+  orig: 28, 23
+  offset: 1, 0
+  index: -1
+cd/1/008
+  rotate: false
+  xy: 53, 3
+  size: 23, 25
+  orig: 24, 26
+  offset: 0, 1
+  index: -1
